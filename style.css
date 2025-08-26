@@ -1,0 +1,34 @@
+.first{
+    display: flex;
+}
+.last{
+    display: flex;
+    align-items: center;
+}
+
+.first button{
+    background: blue;
+    width: 100px;
+    height: 30px;
+    border-radius: 10px;
+    font-size: 20px;
+    color: white;
+}
+
+.first input{
+    font-size: 20px;
+    width: 500px;
+}
+
+.last .slidervalue{
+    font-size: 20px;
+    margin-left: 20px;
+}
+
+.last .number{
+    margin-left: 20px;
+}
+
+.last .character{
+    margin-left: 20px;
+}
